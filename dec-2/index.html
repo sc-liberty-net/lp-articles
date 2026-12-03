@@ -67,8 +67,8 @@
   .prose ul, .prose ol { margin:0; padding-left:1.25rem; display:grid; gap:.55rem; }
   .prose ul li::marker { color:var(--gold-deep); }
   ol.fixes { list-style:none; padding-left:0; counter-reset:fix; gap:1rem; }
-  ol.fixes li { counter-increment:fix; display:grid; grid-template-columns:2.25rem minmax(0,1fr); gap:.5rem; }
-  ol.fixes li::before { content:counter(fix); font-family:var(--serif); font-size:1.5rem; line-height:1.1; color:var(--gold-deep); }
+  ol.fixes li { counter-increment:fix; position:relative; padding-left:2.75rem; }
+  ol.fixes li::before { content:counter(fix); position:absolute; left:0; top:0; font-family:var(--serif); font-size:1.5rem; line-height:1.1; color:var(--gold-deep); }
   #opening .prose p:first-child::first-letter { font-family:var(--serif); float:left; font-size:3.4rem; line-height:.9; padding:.3rem .5rem 0 0; color:var(--gold-deep); }
   a { color:var(--gold-deep); text-decoration-thickness:1px; text-underline-offset:2px; }
   a:hover { text-decoration-thickness:2px; }
