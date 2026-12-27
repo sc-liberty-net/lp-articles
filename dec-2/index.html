@@ -466,7 +466,8 @@
   });
   window.addEventListener("scroll", function () {
     if (!owner) return; var r = owner.getBoundingClientRect();
-    if (owner !== document.activeElement || r.bottom < 0 || r.top > innerHeight) hide(); else { at = null; place(true); }
+    if (owner !== document.activeElement) { hide(); return; }
+    var off = r.bottom < 0 || r.top > innerHeight; card.classList.toggle("on", !off); if (!off) { at = null; place(true); }
   }, { passive: true });
 })();
 </script>
