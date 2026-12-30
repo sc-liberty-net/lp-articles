@@ -521,7 +521,7 @@
    Every save sends all changes made in this browser so far, compared with the page as published. */
 (function () {
   "use strict";
-  var ENDPOINT = "https://script.google.com/macros/s/AKfycbxOBEcttSXNJuRefDo6ABIBORhP3oTfnE1vetVGgidxziJuq9gT64li-nKKM4oIIW_p/exec", PAGE = "practice-what-we-preach", K = "lp-edit:" + PAGE + ":";
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbx9Xl8wmOCQyl8lWWEr89cifbo-3ISwA90tRJphG3GRC6mJG10EAt2fUIaGte7u83YAXQ/exec", PAGE = "practice-what-we-preach", K = "lp-edit:" + PAGE + ":";
   var root = document.documentElement;
   function get(k) { try { return localStorage.getItem(K + k); } catch (e) { return null; } }
   function put(k, v) { try { localStorage.setItem(K + k, v); return true; } catch (e) { return false; } }
